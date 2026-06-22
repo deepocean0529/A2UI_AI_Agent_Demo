@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# A2UI Sample — Frontend Renderer
 
-## Getting Started
+A demo project showcasing **A2UI** (Agent-to-User Interface), Google's open protocol for AI agents to generate rich, interactive UIs through declarative JSON messages.
 
-First, run the development server:
+## What This Demonstrates
+
+- **Dual Renderer**: Switch between the official A2UI native renderer and a custom shadcn/ui renderer — same protocol, same mock data, two different visual implementations.
+- **3 Product Scenarios**: Product Detail, Product Review Form, and Order Checkout — each using different A2UI components and data binding patterns.
+- **Split Screen UI**: Left panel shows configuration, explanation, and action logs. Right panel mimics a chatbot interface rendering agent-generated UI.
+- **No Backend Required**: All AI agent responses are simulated with static mock data.
+
+## Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Framework | Next.js 15 (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS v4 |
+| UI Components | shadcn/ui |
+| A2UI Protocol | `@a2ui/react` + `@a2ui/web_core` |
+
+## Quick Start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scenarios
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| # | Name | Key Components |
+|---|---|---|
+| 1 | Product Detail | Card, Row, Image, ChoicePicker, Slider, Button |
+| 2 | Product Review Form | TextField, Slider, CheckBox, Button |
+| 3 | Order Checkout | List (template binding), Tabs, TextField, Button |
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+See [`docs/project-structure.md`](./docs/project-structure.md) for a full breakdown.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## A2UI Guide
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+See [`docs/a2ui-guide.md`](./docs/a2ui-guide.md) for how A2UI works and how it's used in this project.
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Apache 2.0 — A2UI is created by Google with contributions from CopilotKit and the open source community.
